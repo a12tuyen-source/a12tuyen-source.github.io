@@ -1,0 +1,860 @@
+{
+  "schemaVersion": 1,
+  "id": "le-tham-duong",
+  "title": "Lê Thẩm Dương · Kho audio",
+  "version": "Lê Thẩm Dương",
+  "sourceUrl": "https://lethamduong.edu.vn/",
+  "voice": {
+    "reader": "Lê Thẩm Dương"
+  },
+  "checkedAt": "27/10/2026",
+  "episodes": [
+    {
+      "number": 1,
+      "url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2023-3-4/8139ba87-9269-f29d-4a21-a281c5f2d4a1.mp3",
+      "label": "Bao giờ ngành hữu dụng thành vô dụng? · EDUTALK",
+      "originalTitle": "EDUTALK | TS. Lê Thẩm Dương: Bao giờ ngành hữu dụng thành vô dụng?",
+      "sourceTitle": "Báo Thanh Niên",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/podcastthanhnien/episodes/EDUTALK--TS--L-Thm-Dng-Bao-gi-ngnh-hu-dng-thnh-v-dng-e21nie9",
+      "duration": 927,
+      "published": "Tue, 04 Apr 2023 12:00:56 GMT",
+      "topic": "Sự nghiệp · Hướng nghiệp",
+      "feedUrl": "https://anchor.fm/s/dbfc18b4/podcast/rss",
+      "enclosureUrl": "https://anchor.fm/s/dbfc18b4/podcast/play/67929993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-3-4%2F8139ba87-9269-f29d-4a21-a281c5f2d4a1.mp3",
+      "attribution": "Bản ghi bài nói/đối thoại; thông tin người nói theo chương trình xuất bản.",
+      "checkedAt": "2026-10-27",
+      "rangeSupported": true
+    },
+    {
+      "number": 2,
+      "url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2023-9-16/4ee8f154-4476-fbae-e51b-7cbb76cbba6f.mp3",
+      "label": "Hạnh phúc là gì? · Đối thoại Trương Nguyện Thành",
+      "originalTitle": "Cùng TS. Lê Thẩm Dương tranh luận 'nảy lửa' về hạnh phúc | Đối thoại Trương Nguyện Thành số 1",
+      "sourceTitle": "Báo Thanh Niên",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/podcastthanhnien/episodes/Cng-TS--L-Thm-Dng-tranh-lun-ny-la-v-hnh-phc--i-thoi-Trng-Nguyn-Thnh-s-1-e2al2v4",
+      "duration": 2579,
+      "published": "Mon, 16 Oct 2023 14:45:06 GMT",
+      "topic": "Hạnh phúc · Cuộc sống",
+      "feedUrl": "https://anchor.fm/s/dbfc18b4/podcast/rss",
+      "enclosureUrl": "https://anchor.fm/s/dbfc18b4/podcast/play/77285796/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2023-9-16%2F4ee8f154-4476-fbae-e51b-7cbb76cbba6f.mp3",
+      "attribution": "Bản ghi bài nói/đối thoại; thông tin người nói theo chương trình xuất bản.",
+      "checkedAt": "2026-10-27",
+      "rangeSupported": true
+    },
+    {
+      "number": 3,
+      "url": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2021-05-09/72a5ff9309400a53e644396800e89cea.m4a",
+      "label": "Tái cấu trúc để thành công",
+      "originalTitle": "Tái Cấu Trúc - Chia sẻ của TS. Lê Thẩm Dương",
+      "sourceTitle": "Phương",
+      "sourceUrl": "https://podcasters.spotify.com/pod/show/vuonghoaiphuong/episodes/Ti-Cu-Trc---Chia-s-ca-TS--L-Thm-Dng-e10hf2b",
+      "duration": 10274,
+      "published": "Sun, 09 May 2021 04:12:13 GMT",
+      "topic": "Quản trị · Kinh doanh",
+      "feedUrl": "https://anchor.fm/s/599f88ec/podcast/rss",
+      "enclosureUrl": "https://anchor.fm/s/599f88ec/podcast/play/33126923/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-05-09%2F72a5ff9309400a53e644396800e89cea.m4a",
+      "attribution": "Bản ghi bài nói/đối thoại; thông tin người nói theo chương trình xuất bản.",
+      "checkedAt": "2026-10-27",
+      "rangeSupported": true
+    }
+  ],
+  "resources": [
+    {
+      "type": "video",
+      "title": "ĐI ĐÚNG ĐƯỜNG| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=nrbGcT9-Nac",
+      "duration": "6:25",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "ĐI ĐÚNG ĐƯỜNG| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "SỬ DỤNG NGUỒN LỰC | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=k9o-S-Ur5RI",
+      "duration": "8:12",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "SỬ DỤNG NGUỒN LỰC | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TẠI SAO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=O6_NpdlGCjM",
+      "duration": "6:49",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TẠI SAO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "LÃNH ĐẠO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=eDOkxkcqKeA",
+      "duration": "7:16",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "LÃNH ĐẠO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TỒN TẠI | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=Cd6gi6ydca8",
+      "duration": "8:18",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TỒN TẠI | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "KIỂM SOÁT SẢN XUẤT | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=65s5tYgY_Ks",
+      "duration": "7:29",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "KIỂM SOÁT SẢN XUẤT | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "PHÙ HỢP| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=-dgPuBf32BY",
+      "duration": "9:37",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "PHÙ HỢP| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TÌM VẤN ĐỀ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=laSRyfvG4WQ",
+      "duration": "6:51",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TÌM VẤN ĐỀ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "LÀM VIỆC NHÓM | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=-AelErpKKKw",
+      "duration": "8:32",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "LÀM VIỆC NHÓM | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TƯ DUY HỆ THỐNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=t_YX4mJuXME",
+      "duration": "8:37",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TƯ DUY HỆ THỐNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "LÒNG TIN | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=aBJzg5yQzRI",
+      "duration": "7:52",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "LÒNG TIN | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "CÂN NHẮC LÝ TÍNH| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=8cDaG3RIV5I",
+      "duration": "7:55",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "CÂN NHẮC LÝ TÍNH| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "NHÓM ỦNG HỘ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=wmmAafjsyVc",
+      "duration": "6:32",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "NHÓM ỦNG HỘ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "SỰ TÍN NHIỆM  TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=P4PmXYGKmbY",
+      "duration": "7:51",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "SỰ TÍN NHIỆM  TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "KỶ LUẬT | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=ORmlL4N0Yvc",
+      "duration": "7:49",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "KỶ LUẬT | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "LỰA CHỌN  TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=NzFYnwXuYgE",
+      "duration": "7:44",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "LỰA CHỌN  TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "PHÁT TRIỂN TẬP TRUNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=WAx4NoBc0LE",
+      "duration": "8:20",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "PHÁT TRIỂN TẬP TRUNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "ĐIỀU QUAN TRỌNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=DkDukOeoUr8",
+      "duration": "9:22",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "ĐIỀU QUAN TRỌNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "PHI LÝ TRÍ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=P3JjNG3hb-U",
+      "duration": "7:46",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "PHI LÝ TRÍ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "KHỞI ĐỘNG BÁN | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=nwpAc0RAo_8",
+      "duration": "8:33",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "KHỞI ĐỘNG BÁN | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TƯ DUY SÁNG TẠO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=a19k3oc4qp0",
+      "duration": "8:34",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TƯ DUY SÁNG TẠO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "CHỌN ĐỆ TỬ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=ejfKGTXv2uE",
+      "duration": "8:06",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "CHỌN ĐỆ TỬ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "BÁN HÀNG CHUYÊN NGHIỆP | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=SjauogWKB9U",
+      "duration": "8:17",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "BÁN HÀNG CHUYÊN NGHIỆP | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "VƯỢT QUA LO ÂU | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=g3jK3zjKbpY",
+      "duration": "8:57",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "VƯỢT QUA LO ÂU | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TRAO NIỀM TIN | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=bDnwiitmm98",
+      "duration": "9:05",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TRAO NIỀM TIN | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "THỊ TRƯỜNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=MzMo_x74sG0",
+      "duration": "6:36",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "THỊ TRƯỜNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TƯ DUY | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=Hzb8DVTT3qc",
+      "duration": "8:33",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TƯ DUY | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "TÀI LÃNH ĐẠO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=b6pz6-A7qao",
+      "duration": "11:11",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "TÀI LÃNH ĐẠO | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "CHIA SẺ ƯỚC MƠ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=KtEnD1q4Vis",
+      "duration": "12:13",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "CHIA SẺ ƯỚC MƠ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "CHĂM SÓC KHÁCH HÀNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=X2NRpWduyzM",
+      "duration": "9:27",
+      "sourceTitle": "TS Lê Thẩm Dương · YouTube",
+      "official": true,
+      "provenance": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "checkedAt": "2026-10-27",
+      "topic": "CHĂM SÓC KHÁCH HÀNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026"
+    },
+    {
+      "type": "video",
+      "title": "DÁM NGHĨ - DÁM LÀM| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=rjNaQuuNQlw",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Petrolimex",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "NHẬN DIỆN | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2026",
+      "url": "https://www.youtube.com/watch?v=8aH2uHIVRCs",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Thi Hành Án Dân sự Tp Hồ Chí Minh",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "HÀNH TRANG CỦA PHỤ NỮ THỜI ĐẠI MỚI| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=_1DmywQzaDk",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Văn phòng chính phủ",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "LÀM GÌ ĐỂ HẠNH PHÚC | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=Exy0VByHl6Y",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Bộ Công An",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "Định Vị Bản Thân Là Định Vị Cái Gì?",
+      "url": "https://www.youtube.com/watch?v=xN_q9OjKBSA",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Bộ Quốc Phòng",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "TỌA ĐÀM VỚI BAN DÂN VẬN TRUNG ƯƠNG ĐẢNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=BIGFNKIgekM",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Ban Dân Vận Trung Ương Đảng",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "TỌA ĐÀM VĂN HÓA ỨNG XỬ TẠI THÀNH ĐOÀN THÀNH PHỐ HÀ NỘI | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=Ek8jrnuAmu4",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Trung Ương DTNCSHCM",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "TRẢ LỜI PHỎNG VẤN BẢN TIN TÀI CHÍNH VTV1... - TS LÊ THẨM DƯƠNG",
+      "url": "https://www.youtube.com/watch?v=0BTCKKQiXwk",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Đài truyền hình Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=gJxmXl5LXxU",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Bộ kế hoạch và đầu tư",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "VĂN HÓA DOANH NGHIỆP | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=0DuaQwdt0H8",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Tỉnh ủy tỉnh Thái Nguyên",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "QUẢN TRỊ DOANH NGHIỆP TRONG KỶ NGUYÊN CHUYỂN ĐỔI SỐ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2021",
+      "url": "https://www.youtube.com/watch?v=dweSQ8FJWKI",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Sở KHDT Đà Nẵng",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "HÀNH ĐỘNG CỦA DOANH NGHIỆP | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2021",
+      "url": "https://www.youtube.com/watch?v=mASExNi6kDo",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Sở KHDT Hải Phòng",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "DOANH NGHIỆP THÍCH ỨNG VỚI COVID-19| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2021",
+      "url": "https://www.youtube.com/watch?v=Kg9N4TngfKU",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Đồng tháp",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐÀO TẠO CÔNG TY HONDA | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=MxXYd7oqUUM",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Công ty Honda Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐÀO TẠO INHOUSE TẠI HỘI SỞ VIETCOMBANK -  TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=7JD1AuzKpG0",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Ngân hàng TMCP Ngoại thương Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "VAY NỢ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2023",
+      "url": "https://www.youtube.com/watch?v=CSr5f3Mw72Q",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Tập đoàn công nghiệp - viễn thông quân đội",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "HÀNH TRANG CHO PHỤ NỮ TRONG THỜI ĐẠI SỐ  | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2021",
+      "url": "https://www.youtube.com/watch?v=Vwr_5za13OI",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Tập đoàn công nghiệp - viễn thông quân đội",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "VĂN HÓA DOANH NGHIỆP | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2023",
+      "url": "https://www.youtube.com/watch?v=YEeEv4gIvRc",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Tổng công ty điện lực miền Bắc",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "TỌA ĐÀM ĐỐI TÁC FACEBOOK THẾ GIỚI TẠI VIỆT NAM - TS LÊ THẨM DƯƠNG",
+      "url": "https://www.youtube.com/watch?v=cSHNUdMaO3E",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Social for Good VietNam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐỐI TÁC| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2023",
+      "url": "https://www.youtube.com/watch?v=qorliXys2FI",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Tập đoàn bưu chính viễn thông Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "KHÁCH HÀNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2023",
+      "url": "https://www.youtube.com/watch?v=s_dnFvu-RiM",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Tổng công ty viễn thông Mobifone",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "TRUYỀN CẢM HỨNG VÀ ĐỘNG LỰC CHO NHÂN VIÊN TOYOTA | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=8RRDvc4e2Ig",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Toyota Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "DIỄN GIẢ KHÁCH MỜI NGÂN HÀNG TMCP QUÂN ĐỘI MB  | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=ljQNxs865Dg",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "MB Bank",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "BỐI CẢNH KINH TẾ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2021",
+      "url": "https://www.youtube.com/watch?v=UCpyc-gfFZs",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Ngân hàng TMCP Việt Nam Thịnh Vượng",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐÀO TẠO INHOUSE CHO NGÂN HÀNG TMCP NAM Á  | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=i4Y3zhPiu_s",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Ngân hàng Nam Á",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐÀO TẠO KHÁCH HÀNG TẠI NGÂN HÀNG BIDV | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=tEnsZDwKXd0",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Ngân hàng TMCP đầu tư và phát triển Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐÀO TẠO INHOUSE TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2020",
+      "url": "https://www.youtube.com/watch?v=vcMzR3Caac4",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Tổng công ty cảng hàng không Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐÀO TẠO CÔNG TY BẢO HIỂM PRUDENTIAL  MIỀN TÂY | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2021",
+      "url": "https://www.youtube.com/watch?v=mLFMbugYfRk",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Công ty TNHH bảo hiểm nhân thọ Prudential Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "HỮU DỤNG & VÔ DỤNG NẾU | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=gGJhrBytFhg",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Báo thanh niên",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐẠO ĐỨC NGHỀ NGHIỆP LÀ LÀM ĐƯỢC GÌ | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=bl7JpbzGZwE",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "TCT máy động lực và máy nông nghiệp Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "DOANH NGHIỆP TRONG NỀN KINH TẾ HỖ LOẠN| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=QzwInXquW3I",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "VICEM",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "NGHỀ GÂY ẢNH HƯỞNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=_dYCGusNEKs",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Thép Việt - Nhật",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "DIỄN GIẢ KHÁCH MỜI TOẠ ĐÀM CÔNG TY BẢO HIỂM NHẬN THỌ AIA VIỆT NAM - TS LÊ THẨM DƯƠNG",
+      "url": "https://www.youtube.com/watch?v=9NibpEXhC3M",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "AIA Việt Nam",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "SỨC MẠNH DOANH NGHIỆP | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=_hIjwDxGsVM",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Công ty cổ phần đầu tư xây dựng BCONS",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "YÊU THƯƠNG | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=ZxzDnVDhEg4",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Than Vàng Danh",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "TINH THẦN KHỞI NGHIỆP | TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2022",
+      "url": "https://www.youtube.com/watch?v=3e7R4WvZ62k",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Hiệp hội doanh nghiệp tỉnh Lạng Sơn",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "video",
+      "title": "ĐIỆN LỰC ĐẮK NÔNG| TS LÊ THẨM DƯƠNG MỚI NHẤT NĂM 2023",
+      "url": "https://www.youtube.com/watch?v=96BgrX_pnJs",
+      "sourceTitle": "TS Lê Thẩm Dương",
+      "official": true,
+      "provenance": "https://lethamduong.edu.vn/",
+      "context": "Điện lực Đắk Nông",
+      "checkedAt": "2026-10-27"
+    },
+    {
+      "type": "podcast",
+      "title": "Học cách định vị bản thân. Hãy biết mình là ai? | TS. LÊ THẨM DƯƠNG",
+      "url": "https://open.spotify.com/episode/6LtoXhxKUTev5TJnB7ISlQ",
+      "sourceTitle": "Gafaba.com · Spotify",
+      "official": false,
+      "provenance": "https://open.spotify.com/playlist/79gS7L4NQ7uF1CJXds6V5g",
+      "checkedAt": "2026-10-27",
+      "durationSeconds": 5120,
+      "duration": "1:25:20"
+    },
+    {
+      "type": "podcast",
+      "title": "Kỹ năng mềm: Giao tiếp | Ts Lê Thẩm Dương",
+      "url": "https://open.spotify.com/episode/4lWLhjsRBknM0BxS9ZeyvM",
+      "sourceTitle": "Gafaba.com · Spotify",
+      "official": false,
+      "provenance": "https://open.spotify.com/playlist/79gS7L4NQ7uF1CJXds6V5g",
+      "checkedAt": "2026-10-27",
+      "durationSeconds": 1859,
+      "duration": "30:59"
+    },
+    {
+      "type": "podcast",
+      "title": "Kỹ năng Quản lý tài chính cá nhân - TS LÊ THẨM DƯƠNG",
+      "url": "https://open.spotify.com/episode/2czLhD2z6m4PlNRrDXdHmn",
+      "sourceTitle": "Gafaba.com · Spotify",
+      "official": false,
+      "provenance": "https://open.spotify.com/playlist/79gS7L4NQ7uF1CJXds6V5g",
+      "checkedAt": "2026-10-27",
+      "durationSeconds": 7822,
+      "duration": "2:10:22"
+    },
+    {
+      "type": "podcast",
+      "title": "Bài giảng Kỹ năng mềm hay nhất của Lê Thẩm Dương",
+      "url": "https://open.spotify.com/episode/1GRYEhjYewWw2HSkdeBdY2",
+      "sourceTitle": "Gafaba.com · Spotify",
+      "official": false,
+      "provenance": "https://open.spotify.com/playlist/79gS7L4NQ7uF1CJXds6V5g",
+      "checkedAt": "2026-10-27",
+      "durationSeconds": 6805,
+      "duration": "1:53:25"
+    }
+  ],
+  "sourceDirectory": [
+    {
+      "title": "Website chính thức TS Lê Thẩm Dương",
+      "url": "https://lethamduong.edu.vn/",
+      "note": "Nguồn xác nhận kênh chính thức và danh sách video được giới thiệu."
+    },
+    {
+      "title": "Kênh YouTube chính thức",
+      "url": "https://www.youtube.com/@lethamduongeduvn/videos",
+      "note": "Video được phát bởi trình phát YouTube tại nguồn; chưa phải file audio để lưu ngoại tuyến trên trang này."
+    },
+    {
+      "title": "Báo Thanh Niên · Podcast",
+      "url": "https://podcasts.apple.com/vn/podcast/b%C3%A1o-thanh-ni%C3%AAn/id1676196636",
+      "note": "Hai bài có TS Lê Thẩm Dương xuất hiện; lấy file từ RSS công khai của chương trình."
+    },
+    {
+      "title": "Phương · Vuong Phuong",
+      "url": "https://podcasts.apple.com/vn/podcast/ph%C6%B0%C6%A1ng/id1566224341",
+      "note": "Bản chia sẻ Tái cấu trúc dài 2 giờ 51 phút; nguồn đăng lại, không phải kênh chính thức của diễn giả."
+    },
+    {
+      "title": "Tuyển tập Lê Thẩm Dương trên Spotify",
+      "url": "https://open.spotify.com/playlist/79gS7L4NQ7uF1CJXds6V5g",
+      "note": "Playlist có mục lặp; danh mục này đã gộp liên kết trùng và không tính bản Tái cấu trúc lần thứ hai."
+    },
+    {
+      "title": "Kỹ năng mềm · Tôi Tài Giỏi / Waves trên Nhac.vn",
+      "url": "https://nhac.vn/podcast/bai-giang-hay-nhat-cua-le-tham-duong-ky-nang-mem-toi-tai-gii-pc0dzk",
+      "note": "Cùng bài Kỹ năng mềm đã có trong các nguồn đối chiếu. Nền tảng có thông báo yêu cầu tài khoản/VIP; không đưa file vượt hạn chế vào trình phát."
+    },
+    {
+      "title": "Khóa học chính thức",
+      "url": "https://khoahoc.lethamduong.edu.vn/l/products",
+      "note": "Mở theo quyền truy cập do đơn vị đào tạo cung cấp; không đưa nội dung khóa học yêu cầu mua vào kho nghe trực tiếp."
+    }
+  ],
+  "notes": "Chỉ giữ metadata và link có sẵn. Không lưu audio trên máy chủ, không tách âm thanh từ YouTube. Loại Fonos, nhãn AI/TTS, sách do giọng khác đọc và kết quả chỉ nhắc tên; các nguồn chưa xác minh giọng không được đưa vào danh sách audio trực tiếp.",
+  "researchScope": [
+    "Website và kênh YouTube chính thức",
+    "RSS và danh mục Apple Podcasts",
+    "Spotify và playlist công khai",
+    "Báo Thanh Niên",
+    "Waves / Nhac.vn",
+    "Internet Archive",
+    "SoundCloud RSS",
+    "Trang tổng hợp bài học"
+  ],
+  "excludedNotes": [
+    "Archive có một bản tổng hợp 100 câu nói nhưng nguồn ghi người đăng không xác minh; không tính là giọng của diễn giả.",
+    "SoundCloud RSS đã rà không có tập phù hợp trong dữ liệu đang công khai.",
+    "Các trang chỉ có văn bản/đề cương bài học không được tính là audio."
+  ]
+}

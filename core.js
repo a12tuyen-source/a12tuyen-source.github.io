@@ -1,0 +1,7 @@
+export const KEY='chien-quoc-audio:v1';
+export const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
+export const speedStep=(value,delta)=>Math.round(clamp(Math.round(value*10)+delta,5,30))/10;
+export function time(value){if(!Number.isFinite(value)||value<0)return '00:00';const s=Math.floor(value);return (s>=3600?Math.floor(s/3600)+':':'')+String(Math.floor(s/60)%60).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+export function normalize(raw={},maxEpisode=328){const entries={};for(const [key,v] of Object.entries(raw?.entries||{})){if(!/^\d+$/.test(key)||!v||typeof v!=='object')continue;entries[key]={position:Math.max(0,Number(v.position)||0),duration:Math.max(0,Number(v.duration)||0),completed:!!v.completed,listenedAt:Math.max(0,Number(v.listenedAt)||0)};}return {selected:clamp(Math.trunc(Number(raw?.selected)||1),1,maxEpisode),speed:Math.round(clamp(Number(raw?.speed)||1,.5,3)*10)/10,gain:Math.round(clamp(Number(raw?.gain)||100,100,300)),autoNext:raw?.autoNext!==false,entries};}
+export function nextEpisode(episodes,current,dir=1){const available=episodes.filter(e=>e.id);return dir>0?available.find(e=>e.number>current):available.slice().reverse().find(e=>e.number<current);}
+export function mergeEntries(older,newer){const result={...older};for(const [key,value] of Object.entries(newer)){if(!result[key]||value.listenedAt>=result[key].listenedAt)result[key]=value;}return result;}

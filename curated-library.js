@@ -1,0 +1,10 @@
+import {makeStory,publicUrl,audioLink,cleanText,voiceInfo} from './story-model.js';
+export const COLLECTION_ID='le-tham-duong';
+export const searchText=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLowerCase().replace(/\s+/g,' ').trim();
+export function matchesCatalog(item,query){const terms=searchText(query).split(' ').filter(Boolean),text=searchText([item.number,item.label,item.title,item.sourceTitle,item.publisher,item.topic].join(' '));return terms.every(word=>text.includes(word));}
+export function prepareCollection(raw){
+ const base=makeStory({...raw,voice:{reader:'Lê Thẩm Dương'}}),original=new Map((raw.episodes||[]).map(ep=>[audioLink(ep.url)?.key,ep]));
+ const episodes=base.episodes.map(ep=>{const src=original.get(ep.key)||{};return{...ep,label:cleanText(src.label||ep.label).slice(0,180),sourceTitle:cleanText(src.sourceTitle).slice(0,100),sourceUrl:publicUrl(src.sourceUrl).href,duration:Number(src.duration)||0,published:cleanText(src.published),topic:cleanText(src.topic),attribution:cleanText(src.attribution)};});
+ const resources=[],seen=new Set();for(const item of raw.resources||[]){try{const url=publicUrl(item.url),label=cleanText(item.title);if(seen.has(url.href)||voiceInfo(label).status==='ai')continue;seen.add(url.href);resources.push({title:label,url:url.href,sourceTitle:cleanText(item.sourceTitle),type:['video','podcast'].includes(item.type)?item.type:'source',duration:cleanText(item.duration),durationSeconds:Math.max(0,Number(item.durationSeconds)||0),topic:cleanText(item.topic),provenance:cleanText(item.provenance),official:!!item.official});}catch{}}
+ return{...base,id:COLLECTION_ID,curated:true,collection:true,title:'Lê Thẩm Dương · Kho audio',subtitle:episodes.length+' bài nghe trực tiếp · '+resources.length+' video / podcast nghe trong trang',episodes,resources,checkedAt:raw.checkedAt,sourceDirectory:(raw.sourceDirectory||[]).flatMap(item=>{try{return[{title:cleanText(item.title),url:publicUrl(item.url).href,note:cleanText(item.note)}];}catch{return[];}}),notes:cleanText(raw.notes)};
+}
