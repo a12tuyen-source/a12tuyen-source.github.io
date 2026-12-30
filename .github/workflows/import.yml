@@ -1,0 +1,34 @@
+name: Publish Sau Sach website
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'a12tuyen-source/a12tuyen-source.github.io' && github.event.before == 'da3f7020855bb712883306676844e8627a91b668'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify files and publish the static site
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum --check <<'SHA'
+          ad5df120708b9eb3196cf500682349f394d5036eb229ebd7c5e86da9a6820df3  kho-sach.tar.gz
+          bd2fc825c3c2e6fd65f9a428b58a4767044077491c244c67cc5ad592f468b0ae  trang-nghe.tar.gz
+          SHA
+          tar -xzf kho-sach.tar.gz
+          tar -xzf trang-nghe.tar.gz
+          test -f index.html && test -f .nojekyll
+          git rm -q kho-sach.tar.gz trang-nghe.tar.gz
+          git add -A
+          git rm -q --cached .github/workflows/import.yml
+          test "$(git write-tree)" = 'b7703dea8c923dbd1b5d3e389e5525ee0e31694b'
+          git add .github/workflows/import.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Xuất bản Sâu Sách trên GitHub Pages'
+          git push origin HEAD:main
