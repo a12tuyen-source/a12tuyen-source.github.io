@@ -15,11 +15,11 @@ export async function browserAudio(request,cache,network=fetch){
   }catch{}
   return network(request);
 }
-const SHELL='cq-shell-pages-156-1';
+const SHELL='cq-shell-pages-156-2';
 const FILES=["/","/index.html","/site.css","/manifest.webmanifest","/icon.svg","/native-book-about.json","/episodes.json","/le-tham-duong.json","/catalog-index.json","/book-covers.json","/spotify-player.html","/app.js","/audio-output.js","/background-audio.js","/book-about.js","/book-covers.js","/book-journey.js","/book-luck.js","/book-share.js","/book-wishes.js","/bookmark-flight.js","/bookmark-link.js","/business-model.js","/cache-worker.js","/catalog-directory.js","/catalog-library.js","/catalog-media.js","/catalog-model.js","/core.js","/curated-library.js","/download-queue.js","/embed-player.js","/entry-screen.js","/favorite-motion.js","/garden-art.js","/garden-hatching.js","/garden-model.js","/garden-notices.js","/garden-ui.js","/library-refresh.js","/literary-origin.js","/local-audio.js","/media-cache.js","/media-session.js","/mobile-policy.js","/pages-audio.js","/personal-tools-model.js","/personal-tools.js","/personal-topics.js","/playback-journal.js","/playback.js","/prefix-stream.js","/reader-sync-model.js","/reception-model.js","/smart-search.js","/spotify-bridge.js","/story-model.js","/brand/apple-touch-icon-glow.png","/brand/apple-touch-icon.png","/brand/favicon-32.png","/brand/favicon-glow-32.png","/brand/icon-192.png","/brand/icon-512.png","/brand/icon-glow-192.png","/brand/icon-glow-512.png","/brand/logo-glow.webp","/brand/logo.webp","/garden/creatures.webp","/garden/meadow.webp"];
 if(typeof self!=='undefined'&&self.registration){
  self.addEventListener('message',backgroundAudioMessage);
- self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
+ self.addEventListener('install',event=>event.waitUntil(caches.open(SHELL).then(cache=>cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting())));
  self.addEventListener('activate',event=>event.waitUntil((async()=>{const old=(await caches.keys()).filter(name=>name.startsWith('cq-shell-')&&name!==SHELL);for(const name of old.slice(0,-1))await caches.delete(name);await self.clients.claim();})()));
  self.addEventListener('fetch',event=>{
   const request=event.request,url=new URL(request.url);

@@ -184,7 +184,7 @@ const transport=new PlaybackTransport(audio,{resolveSource:resolveDeviceSource,c
 const backgroundChecks=new BackgroundPlaybackChecks(transport,()=>cacheReady?worker:null,checkSleep);
 const stats={track(){},finish(){},sampleExternal(){},endExternal(){}};
 
-function play({showPlayer=true}={}){if(document.body.inert||!selected)return;setPlayerDismissed(false);mediaKeeper.begin();updateDock();try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch{}if(embedActive){updateMedia();if(showPlayer)showListenDialog();embedded.play();return;}status();if(device.sleep?.until&&device.sleep.until<=Date.now()){device.sleep={end:false,until:0};saveDevice();updateSleep();}// Select a complete local file only before a new playback request, never
+function play({showPlayer=true}={}){if(document.body.inert||!selected)return;if(document.getElementById('drivePanel')?.open)endDrivePreview();setPlayerDismissed(false);mediaKeeper.begin();updateDock();try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch{}if(embedActive){updateMedia();if(showPlayer)showListenDialog();embedded.play();return;}status();if(device.sleep?.until&&device.sleep.until<=Date.now()){device.sleep={end:false,until:0};saveDevice();updateSleep();}// Select a complete local file only before a new playback request, never
  // interrupt a healthy stream just because a download finished.
  const local=resolveDeviceSource(transport.base);
  if(local&&!transport.wanted&&audio.src!==local&&!audio.error&&!audio.ended)transport.setSource(transport.base,Math.max(transport.position,currentPosition()));
@@ -235,7 +235,7 @@ function focusCurrentEpisodeList(behavior='auto'){
  });
 }
 function goToCurrent(){const wasOpen=$('listenDialog').open;showListenDialog();if(embedActive){$('embeddedPlayer').scrollIntoView({behavior:'smooth',block:'start'});return;}if(wasOpen)focusCurrentEpisodeList(window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth');}
-function select(number,autoplay=false){if(document.body.inert)return;const index=episodes.findIndex(e=>e.number===number&&e.id),ep=episodes[index];if(!ep)return;closeEmbedded();if(selected?.number===number){if(autoplay)play();return;}saveProgress(true);cancelAuto();selected=ep;state.selected=number;const entry=state.entries[number];pendingPosition=entry?.completed?0:entry?.position||0;transport.setSource('/audio/'+mediaKey(ep),pendingPosition);syncLocalSources();journal.record('chapter','',{force:true});transport.setRate(state.speed);if(autoplay)play();$('episodeTitle').textContent=story.collection?ep.label:'Tập '+num(number);$('chapterIndex').textContent=String(index+1).padStart(2,'0')+' / '+episodes.length;$('resumeNote').textContent=entry?.position&&!entry.completed?'Nghe tiếp từ '+time(entry.position):entry?.completed?'Đã nghe xong · Có thể nghe lại từ đầu.':(story.collection?ep.sourceTitle:story.id===BUILTIN_ID?'Thế cục Quỷ Cốc Tử':story.version||story.title);$('driveLink').hidden=true;$('driveLink').href=ep.driveUrl||ep.sourceUrl||story.sourceUrl||'/';$('driveLink').textContent='Mở nguồn bài đang chọn ↗';$('prev').disabled=!nextEpisode(episodes,number,-1);$('next').disabled=!nextEpisode(episodes,number,1);persist();status();updateTimes();updatePlayback();updateLocal();
+function select(number,autoplay=false){if(document.body.inert)return;const index=episodes.findIndex(e=>e.number===number&&e.id),ep=episodes[index];if(!ep)return;closeEmbedded();if(selected?.number===number){if(autoplay)play();return;}saveProgress(true);cancelAuto();selected=ep;state.selected=number;const entry=state.entries[number];pendingPosition=entry?.completed?0:entry?.position||0;transport.setSource('/audio/'+mediaKey(ep),pendingPosition);syncLocalSources();journal.record('chapter','',{force:true});transport.setRate(state.speed);if(autoplay)play();$('episodeTitle').textContent=story.collection?ep.label:'Tập '+num(number);$('chapterIndex').textContent=String(index+1).padStart(2,'0')+' / '+episodes.length;$('resumeNote').textContent=entry?.position&&!entry.completed?'Nghe tiếp từ '+time(entry.position):entry?.completed?'Đã nghe xong · Có thể nghe lại từ đầu.':(story.collection?ep.sourceTitle:story.id===BUILTIN_ID?'Thế cục Quỷ Cốc Tử':story.version||story.title);if($('openDrivePreview'))$('openDrivePreview').hidden=true;$('driveLink').hidden=true;$('driveLink').href=ep.driveUrl||ep.sourceUrl||story.sourceUrl||'/';$('driveLink').textContent='Mở nguồn bài đang chọn ↗';$('prev').disabled=!nextEpisode(episodes,number,-1);$('next').disabled=!nextEpisode(episodes,number,1);persist();status();updateTimes();updatePlayback();updateLocal();
  if(filter==='all'&&!$('search').value&&(index<listStart||index>=limit))focusCurrentEpisodeList();else renderList();
  updateMedia();
 }
@@ -691,3 +691,90 @@ audio.addEventListener('error',()=>{
  if(!external.hidden)external.textContent='Không phát được tại đây? Mở nguồn gốc ↗';
 });
 audio.addEventListener('playing',()=>{$('driveLink').hidden=true;});
+
+// Some browsers can open a shared Drive file only in Google's own player.
+// Keep this isolated from the main transport. Cross-origin frames expose no time events.
+import {directSource as directPagesSource} from './pages-audio.js';
+const drivePanel=document.createElement('dialog');
+drivePanel.id='drivePanel';
+drivePanel.setAttribute('aria-labelledby','drivePanelHeading');
+drivePanel.innerHTML=`
+<style>
+#drivePanel{background:var(--paper);color:var(--ink);padding:16px;border:1px solid #9995;border-radius:22px;width:min(96vw,520px);max-height:93dvh;overflow:auto;box-sizing:border-box;box-shadow:0 16px 65px #0004;margin:auto}
+#drivePanel::backdrop{background:#161713a6}
+#drivePanel header,#drivePanel footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#drivePanel h2{font-size:17px;line-height:1.4;margin:0}
+#drivePanel footer{margin-top:10px;font-size:14px}
+#drivePanel button,#openDrivePreview{padding:9px 13px;line-height:1.3;font:inherit;border-radius:16px;background:var(--ink);color:var(--paper);border:none;cursor:pointer}
+#drivePanel button:disabled{opacity:.4;cursor:default}
+#drivePanel a{display:block;text-align:center;color:var(--ink);margin-top:12px;font-size:13px}
+#drivePanel p{font-size:13px;line-height:1.55;margin:10px 0}
+#drivePanel .driveInfo{color:var(--muted);font-size:12px}
+#drivePanel iframe{display:block;width:100%;height:clamp(150px,36dvh,290px);border:0;background:#222;border-radius:14px}
+#openDrivePreview:not([hidden]){display:block;margin:7px auto;font-size:13px}
+</style>
+<header><h2 id="drivePanelHeading"></h2><button type="button" id="driveClose" aria-label="Đóng trình phát Drive">✕</button></header>
+<p>Chạm nút phát trong khung Google Drive để nghe tập này.</p>
+<div id="driveFrameHost"></div>
+<footer><button type="button" id="drivePrev">Tập trước</button><strong id="driveChapter"></strong><button type="button" id="driveNext">Tập sau</button></footer>
+<a id="driveExternal" target="_blank" rel="noopener noreferrer">Mở trong Google Drive ↗</a>
+<p class="driveInfo">Trong khung này, bạn cần tự chuyển tập. Sâu Sách không thể hẹn giờ hoặc ghi nhớ số phút đã nghe trên Drive.</p>`;
+document.body.append(drivePanel);
+const openDrive=document.createElement('button');
+openDrive.id='openDrivePreview';openDrive.type='button';openDrive.hidden=true;
+openDrive.textContent='Nghe bằng trình phát Google Drive';
+$('status').after(openDrive);
+function driveFileId(ep){
+ if(!ep?.id)return '';
+ const key=mediaKey(ep);
+ if(!key)return '';
+ try{
+  const target=new URL(directPagesSource('/audio/'+key),location.origin);
+  const id=target.searchParams.get('id');
+  return target.hostname==='drive.usercontent.google.com'&&/^[\w-]{10,150}$/.test(id||'')?id:'';
+ }catch{return '';}
+}
+function endDrivePreview(){
+ $('driveFrameHost').replaceChildren();
+ if(drivePanel.open)drivePanel.close();
+}
+function openDriveEpisode(ep){
+ const id=driveFileId(ep);
+ if(!id||embedActive||navigator.onLine===false)return;
+ const url='https://drive.google.com/file/d/'+id;
+ pause();mediaKeeper.release();
+ if(ep!==selected)select(ep.number,false);
+ if(selected!==ep)return;
+ status('Tập này có thể nghe bằng trình phát Google Drive.');
+ openDrive.hidden=false;
+ $('drivePanelHeading').textContent=story.title;
+ $('driveChapter').textContent='Tập '+ep.number;
+ $('driveExternal').href=url+'/view';
+ for(const [button,step]of [[$('drivePrev'),-1],[$('driveNext'),1]]){
+  const next=nextEpisode(episodes,ep.number,step);
+  button.disabled=!next;
+  button.onclick=()=>{
+   if(!next)return;
+   if(driveFileId(next))openDriveEpisode(next);
+   else{endDrivePreview();select(next.number,true);}
+  };
+ }
+ const frame=document.createElement('iframe');
+ frame.title='Google Drive · '+story.title+' · Tập '+ep.number;
+ frame.referrerPolicy='no-referrer';
+ frame.src=url+'/preview';
+ $('driveFrameHost').replaceChildren(frame);
+ if(!drivePanel.open)drivePanel.showModal();
+}
+openDrive.onclick=()=>openDriveEpisode(selected);
+$('driveClose').onclick=endDrivePreview;
+drivePanel.addEventListener('close',()=>{if(!drivePanel.open)$('driveFrameHost').replaceChildren();});
+$('listenDialog').addEventListener('close',endDrivePreview);
+audio.addEventListener('playing',()=>{openDrive.hidden=true;endDrivePreview();});
+audio.addEventListener('error',()=>{
+ if(!selected||embedActive||!audio.error||navigator.onLine===false||!driveFileId(selected)||!audio.src.startsWith('https://drive.')||transport.hasLocalCopy())return;
+ openDrive.hidden=false;
+ if(!transport.wanted||transport.startedPlayback||drivePanel.open)return;
+ if($('listenDialog').open&&!document.hidden)openDriveEpisode(selected);
+ else{pause();status('Mở trình phát để nghe tập này trên Google Drive.');}
+});
